@@ -1,4 +1,9 @@
 # Latest updates
+### Apr 24 - Alpha - v0.8.3
+* Various bugfixes
+* Additional validaters on settings page
+* Readme updates
+
 ### Apr 23 - Alpha - v0.8.2
 * Various bugfixes
 * Improved error handling

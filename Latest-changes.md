@@ -1,6 +1,7 @@
 # Latest updates
 ### Apr xx - Alpha - v0.8.5 (coming soon)
 * Moved troubleshooting section from readme to wiki
+* Cleaned up readme page a little
 
 ### Apr 25 - Alpha - v0.8.4
 * Various bugfixes

@@ -1,4 +1,9 @@
 # Latest updates
+### Apr 25 - Alpha - v0.8.4
+* Various bugfixes
+* Fix for settings class returning before settings loaded. 
+* Readme updates
+
 ### Apr 24 - Alpha - v0.8.3
 * Various bugfixes
 * Additional validaters on settings page

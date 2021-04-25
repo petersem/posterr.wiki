@@ -1,4 +1,7 @@
 # Latest updates
+### Apr xx - Alpha - v0.8.5
+* Moved troubleshooting section from readme to wiki
+
 ### Apr 25 - Alpha - v0.8.4
 * Various bugfixes
 * Fix for settings class returning before settings loaded. 

@@ -1,4 +1,3 @@
-## Troubleshooting
 Should you encounter a problem, it may be listed here:
 ### Container not starting
 Check your yaml against what is in the example here. It could be as simple as a formatting issue with spaces or tabs. (tabs not allowed in yaml) 

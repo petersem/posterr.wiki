@@ -11,6 +11,8 @@ This could be that the default port `3000` is in use already. Try setting it to 
 Try refreshing your browser. Images are cached locally and dependant on your internet speed, may take a few seconds to initially load.
 ### The poster image looks to be the wrong size
 Posters for Now screening and on-demand, come from your plex library. Find the media item in your library and update the poster art. 
+### Missing Sonarr, Radarr, or on-demand slides
+It is possible that Plex, Sonarr, or Radarr may have been unavailable for some reason when Posterr tried to poll them for data. Because data loads for on-demand and coming soon are infrequent, the data may be missing. Whilst this will sort itself out within a day, you can go to settings and click 'save' to force a system restart.
 ### No TV theme being played
 Provided that you have enabled the TV theme option, then this *is normal*. Most, but *not all*, TV shows have themes available.
 ### Not getting music when a movie title is displayed (or music repetative)

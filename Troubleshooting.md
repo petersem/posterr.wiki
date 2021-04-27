@@ -8,7 +8,8 @@ Check the `Refresh Duration` and `Slide Duration` values. Its likely that this i
 ### Container started but cannot access the app in a browser
 This could be that the default port `3000` is in use already. Try setting it to another port, like 9876.
 ### The poster image doesn't load
-Try refreshing your browser. Images are cached locally and dependant on your internet speed, may take a few seconds to initially load.
+* Try refreshing your browser. Images are cached locally and dependant on your internet speed may take a few seconds to initially load.
+* Most of these kinds of issues will resolve themselves on the next cycle of slides, or after the refresh period elapses. 
 ### The poster image looks to be the wrong size
 Posters for Now screening and on-demand, come from your plex library. Find the media item in your library and update the poster art. 
 ### Missing Sonarr, Radarr, or on-demand slides

@@ -6,6 +6,5 @@ These are the known issues for the current release:
  - Not all screen sizes and resolutions will scale and look correct at this stage.
  - Long taglines get cut off on smaller displays
  - Progress bar does not always match the width of the poster
- - Possible app crash if plex unavailable (to be confirmed)
 
 _See the issues section on GitHub for a full list of defect and enhancement requests._

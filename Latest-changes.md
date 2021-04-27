@@ -1,8 +1,11 @@
 # Latest updates
-### Apr xx - Alpha - v0.8.5 (coming soon)
+### Apr xx - Alpha - v0.8.6 (coming soon)
+* 
+
+### Apr 28- Alpha - v0.8.5
 * Moved troubleshooting section from readme to the wiki
 * Cleaned up readme page a little
-* Vastly improved error handling and recover
+* Vastly improved error handling and recovery for Plex, Sonarr, and Radarr.
 
 ### Apr 25 - Alpha - v0.8.4
 * Various bugfixes

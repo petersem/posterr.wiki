@@ -1,6 +1,10 @@
 # Latest updates
-### Apr xx - Alpha - v0.8.6 (coming soon)
+### Apr xx - Alpha - v0.8.7 (coming soon)
 * 
+
+### Apr 28 - Alpha - v0.8.6 (coming soon)
+* Improved error handling on settings load / save 
+* Changed settings read/save to synchronous calls as async calls were causing conflicts
 
 ### Apr 28- Alpha - v0.8.5
 * Moved troubleshooting section from readme to the wiki

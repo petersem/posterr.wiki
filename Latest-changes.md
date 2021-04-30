@@ -1,6 +1,11 @@
 # Latest updates
-### Apr xx - Alpha - v0.8.7 (coming soon)
+### Apr xx - Alpha - v0.8.8 (coming soon)
+* Added glass effect to artwork
 * 
+
+### Apr 30 - Alpha - v0.8.7
+* bugfixes
+* Added a debug page to the settings menu to assist with remote debugging
 
 ### Apr 28 - Alpha - v0.8.6 (coming soon)
 * Improved error handling on settings load / save 

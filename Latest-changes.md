@@ -1,5 +1,5 @@
 # Latest updates
-### Apr xx - Alpha - v0.8.8 (coming soon)
+### May xx - Alpha - v0.8.8 (coming soon)
 * Added glass effect to artwork
 * 
 

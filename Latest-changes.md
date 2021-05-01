@@ -1,7 +1,10 @@
 # Latest updates
+### May xx - Alpha - v0.8.9 (coming soon)
+* 
+
 ### May xx - Alpha - v0.8.8 (coming soon)
 * Added glass effect to artwork
-* 
+* Added radarr and sonarr health checks to debug page
 
 ### Apr 30 - Alpha - v0.8.7
 * bugfixes

@@ -2,7 +2,7 @@
 ### May xx - Alpha - v0.8.9 (coming soon)
 * 
 
-### May xx - Alpha - v0.8.8 (coming soon)
+### May xx - Alpha - v0.8.8 
 * Added glass effect to artwork
 * Added radarr and sonarr health checks to debug page
 

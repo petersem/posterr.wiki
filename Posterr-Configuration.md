@@ -1,4 +1,5 @@
 Following is a description of each setup option. Options with a **'*'** are mandatory.
+> Also see the [Example Configurations](https://github.com/petersem/posterr/wiki/Example-configurations) for common use cases.
 
 #### General Options
 |Option|Description  |

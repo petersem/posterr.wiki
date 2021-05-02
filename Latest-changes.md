@@ -1,6 +1,6 @@
 # Latest updates
 ### May xx - Alpha - v0.8.9 (coming soon)
-* 
+* Inreased background art brightness and blur
 
 ### May 2 - Alpha - v0.8.8 
 * Added glass effect to artwork

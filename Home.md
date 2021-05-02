@@ -1,6 +1,6 @@
 Welcome to the Posterr wiki!
 
-This is where Poster progress and eventual documentation may live.
+This is where Posterr progress and documentation will be located.
 
 The current plan is that v0.9 will be the official beta. :)
 

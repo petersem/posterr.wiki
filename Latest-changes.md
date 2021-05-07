@@ -1,10 +1,13 @@
 # Latest updates
-### May xx - Alpha - v0.8.9 (coming soon)
+### May  - Alpha - v0.8.10 (coming soon)
+* 
+
+### May 7 - Alpha - v0.8.9 
 * Inreased background art brightness and blur
 
 ### May 2 - Alpha - v0.8.8 
-* Added glass effect to artwork
-* Added radarr and sonarr health checks to debug page
+* Added glass effect to the artwork
+* Added Radarr and Sonarr health checks to debug page
 
 ### Apr 30 - Alpha - v0.8.7
 * bugfixes

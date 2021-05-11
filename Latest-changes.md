@@ -1,6 +1,7 @@
 # Latest updates
 ### May  - Alpha - v0.8.10 (coming soon)
-* 
+* The Plex TV agent is now a pre-requisite for Posterr, if you want TV theme tunes. Unfortunately, the use of the Plex agent resulted in previous critical data being removed. The Plex scanner and agent are the recommended options for Plex, so Poster is following suit.
+* Bug fixes
 
 ### May 7 - Alpha - v0.8.9 
 * Inreased background art brightness and blur

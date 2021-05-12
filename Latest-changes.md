@@ -1,5 +1,6 @@
 # Latest updates
 ### May  - Alpha - v0.8.11 (coming soon)
+* Fixed scrolling transition issue
 * 
 
 ### May 11 - Alpha - v0.8.10 

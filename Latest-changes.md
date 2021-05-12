@@ -1,5 +1,11 @@
 # Latest updates
-### May  - Alpha - v0.8.11 (coming soon)
+### May  - Alpha - v0.8.13 (coming soon)
+* 
+
+### May 12 - Alpha - v0.8.12 
+* Fix for breaking bug in the last build (Sorry!)
+
+### May 12 - Alpha - v0.8.11 
 * Fixed scrolling transition issue
 * Minor bug fixes
 

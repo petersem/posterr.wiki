@@ -14,7 +14,7 @@ Following is a description of each setup option. Options with a **'*'** are mand
 #### Plex Options
 |Option|Description  |
 |--|--|
-|*HTTPS connection|`ON / OFF` If your Plex server requires a secure connections|
+|*HTTPS connection|`ON / OFF` If your Plex server requires a secure connections _(leave this off if using a reverse proxy)_|
 |*Server IP|The IP or domain name for plex (exclude http/https)|
 |*Server port|The port Plex uses (default is 32400)|
 |*Plex token|Token required to access Plex. ([Finding a Plex token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/))|

@@ -8,8 +8,8 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |*Slide duration|How long (in seconds) a slide will be shown for. (suggest 5-30 seconds)|
 |*Refresh period|How long (in seconds) before the browser auto-refreshes all slides (suggested 120-300 seconds)|
 |Enable background artwork|Shows media artwork in a faded background behind the poster|
-|TV theme tunes|`ON / OFF` Enable to play TV theme tunes. (note: some TV themes are unavaible) |
-|Generic movie themes|`ON / OFF` Enable to play random tunes for slides that show movies.|
+|TV themes|`ON / OFF` Enable to play TV theme tunes. (note: some TV themes are unavaible) |
+|Movie themes|`ON / OFF` Enable to play theme.mp3 file from your movie file (if present), or play random tunes (add your own mp3's)|
 |Slide Transitions|`Slide / Fade` The slide transition effect.|
 #### Plex Options
 |Option|Description  |

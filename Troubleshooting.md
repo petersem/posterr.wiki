@@ -15,7 +15,8 @@ Posters for Now screening and on-demand, come from your plex library. Find the m
 ### Missing Sonarr, Radarr, or on-demand slides
 It is possible that Plex, Sonarr, or Radarr may have been unavailable for some reason when Posterr tried to poll them for data. Because data loads for on-demand and coming soon are infrequent, the data may be missing. Whilst this will sort itself out within a day, you can go to settings and click 'save' to force a system restart.
 ### No TV theme being played
-Provided that you have enabled the TV theme option, then this *is normal*. Most, but *not all*, TV shows have themes available.
+* Provided that you have enabled the TV theme option, then this *is normal*. Most, but *not all*, TV shows have themes available.
+* If you are never getting tv themes, then ensure that you are using the 'plex tv series' agent for your tv library. 
 ### Not getting music when a movie title is displayed (or music repetative)
 Providing you have enabled the Movie themes option, then there are two choices for music to play with movies. (In either case, if you don't have enough themes, then there will be duplication)
  - Use the provided royalty-free titles. (Leave out the volume mount for /randomthemes in your YAML)

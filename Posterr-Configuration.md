@@ -6,7 +6,6 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |--|--|
 |*Password |Settings page password|
 |*Slide duration|How long (in seconds) a slide will be shown for. (suggest 5-30 seconds)|
-|*Refresh period|How long (in seconds) before the browser auto-refreshes all slides (suggested 120-300 seconds)|
 |Enable background artwork|Shows media artwork in a faded background behind the poster|
 |TV themes|`ON / OFF` Enable to play TV theme tunes. (note: some TV themes are unavaible) |
 |Movie themes|`ON / OFF` Enable to play theme.mp3 file from your movie file (if present), or play random tunes (add your own mp3's)|

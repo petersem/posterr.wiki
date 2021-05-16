@@ -1,6 +1,12 @@
 # Latest updates
-### May  - Alpha - v0.8.13 (coming soon)
+### May  - Alpha - v0.8.14 (coming soon)
 * 
+
+### May 17 - Alpha - v0.8.13
+* Removed need to have refresh period. Will now reload data every time the slides finish a cycle.
+* Minor bug fixes 
+* Movie theme will play if theme.mp3 present in movie folder, else random theme will play
+* Updated to use 'plex movie' and 'plex tv series' agents. It still works with other agents, but theme.mp3 files that are added to media folders will not play.
 
 ### May 12 - Alpha - v0.8.12 
 * Fix for breaking bug in the last build (Sorry!)

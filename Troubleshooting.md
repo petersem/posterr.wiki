@@ -4,7 +4,7 @@ Check your yaml against what is in the example here. It could be as simple as a 
 ### Container crashing after start
 Check the container logs and see what they say. Ensure that there are no firewalls enabled that are blocking docker bridge networks, or access to Plex, Sonarr, and Radarr. 
 ### Not all the expected slides are showing
-Check the `Slide Duration` and the number on-demand values. If you have a lot of on-demand titles selected, they can take a little while to download. Try waiting after you have changed settings, or refresh the screen. (This is more prevalent with themes, art, slower Plex servers and larger on-demand numbers) You can also try to reduce the number of on-demand slides, along with the on-demand refresh. 
+Check the `Slide Duration` and the `number on-demand` values. If you have a lot of on-demand titles selected, they can take a little while to download. Try waiting after you have changed settings, or refresh the screen. (This is more prevalent with themes, art, slower Plex servers and larger on-demand numbers) You can also try to reduce the number of on-demand slides, along with the on-demand refresh. 
 ### Container started but cannot access the app in a browser
 This could be that the default port `3000` is in use already. Try setting it to another port, like 9876.
 ### The poster image doesn't load

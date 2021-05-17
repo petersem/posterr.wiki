@@ -1,5 +1,6 @@
 # Latest updates
 ### May  - Alpha - v0.8.14 (coming soon)
+* On-demand titles from multiple libraries are now shuffled before displaying
 * 
 
 ### May 17 - Alpha - v0.8.13

@@ -7,6 +7,7 @@
 * Minor bug fixes 
 * Movie theme will play if theme.mp3 present in movie folder, else random theme will play
 * Updated to use 'plex movie' and 'plex tv series' agents. It still works with other agents, but theme.mp3 files that are added to media folders will not play.
+* Added browser to server connection checks every 5 seconds. If the connection goes down (eg Posterr container update), then the browser will try to re-establish connectivity every 5 seconds. 
 
 ### May 12 - Alpha - v0.8.12 
 * Fix for breaking bug in the last build (Sorry!)

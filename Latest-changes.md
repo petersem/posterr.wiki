@@ -1,4 +1,3 @@
-# Latest updates
 ### May  - Alpha - v0.8.14 (coming soon)
 * Fixed issue where on-demand slides did not disable when set to 0
 * Minor bug fixes

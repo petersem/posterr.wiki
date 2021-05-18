@@ -1,6 +1,5 @@
 # Latest updates
 ### May  - Alpha - v0.8.14 (coming soon)
-* On-demand titles from multiple libraries are now shuffled before displaying
 * Fixed issue where on-demand slides did not disable when set to 0
 * Minor bug fixes
 * Set limits on the number of on-demand slides that can be displayed. This is to ensure system performance across platforms. 

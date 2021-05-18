@@ -1,4 +1,7 @@
-### May  - Alpha - v0.8.14 (coming soon)
+### May  - Alpha - v0.8.15 (coming soon)
+* 
+
+### May 18 - Alpha - v0.8.14 
 * Fixed issue where on-demand slides did not disable when set to 0
 * Minor bug fixes
 * Set limits on the number of on-demand slides that can be displayed. This is to ensure system performance across platforms. 

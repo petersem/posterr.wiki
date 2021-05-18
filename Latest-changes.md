@@ -1,7 +1,14 @@
 # Latest updates
 ### May  - Alpha - v0.8.14 (coming soon)
 * On-demand titles from multiple libraries are now shuffled before displaying
-* 
+* Fixed issue where on-demand slides did not disable when set to 0
+* Minor bug fixes
+* Set limits on the number of on-demand slides that can be displayed. This is to ensure system performance across platforms. 
+** For 'no themes' it is 300 on-demand slides, across all specified libraries
+** For 'either, or both themes', the total is 150.
+* Added shuffle option for on-demand, coming soon (Radarr), and coming soon (Sonarr). Now screening/playing will always show first.
+* Improved validation messages to help people enter the best settings for their needs
+* Limit to on-demand refresh is 10 or more. This is because it is a CPU and network-intensive operation. 
 
 ### May 17 - Alpha - v0.8.13
 * Removed need to have refresh period. Will now reload data every time the slides finish a cycle.

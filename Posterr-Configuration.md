@@ -10,6 +10,7 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |TV themes|`ON / OFF` Enable to play TV theme tunes. (note: some TV themes are unavaible) |
 |Movie themes|`ON / OFF` Enable to play theme.mp3 file from your movie file (if present), or play random tunes (add your own mp3's)|
 |Slide Transitions|`Slide / Fade` The slide transition effect.|
+> *Important* If you choose to self-host your own mp3 files in the `/randomthemes` directory, then you should limit these to 30 seconds in length and a lower bit rate. (I use [_FFMeg Batch Converter._](https://sourceforge.net/projects/ffmpeg-batch/) Failing to do this may result in images or themes not loading before the corresponding slide is reached.
 #### Plex Options
 |Option|Description  |
 |--|--|

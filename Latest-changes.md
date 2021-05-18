@@ -8,7 +8,7 @@
 ** For 'either, or both themes', the total is 150.
 * Added shuffle option for on-demand, coming soon (Radarr), and coming soon (Sonarr). Now screening/playing will always show first.
 * Improved validation messages to help people enter the best settings for their needs
-* Limit to on-demand refresh is 10 or more. This is because it is a CPU and network-intensive operation. 
+* Limit to on-demand refresh is 10 minutes or more. This is because it is a CPU and network-intensive operation. 
 
 ### May 17 - Alpha - v0.8.13
 * Removed need to have refresh period. Will now reload data every time the slides finish a cycle.

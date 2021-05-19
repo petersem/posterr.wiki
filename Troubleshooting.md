@@ -12,14 +12,12 @@ This indicates that your browser window is too small to display the poster witho
 ### The poster image looks to be the wrong size
 * Posters for Now screening and on-demand, come from your Plex library. Find the media item in your library and update the poster image / artwork. 
 * Whilst rare, I have seen this for Sonarr too. Unfortunately, we have no control over the Sonarr images.
-### Missing Sonarr, Radarr, or on-demand slides
-It is possible that Plex, Sonarr, or Radarr may have been unavailable for some reason when Posterr tried to poll them for data. Because data loads for on-demand and coming soon are infrequent, the data may be missing. Whilst this will sort itself out within a day, you can go to settings and click 'save' to force a system restart.
 ### No themes being played
 * Provided that you have enabled the TV theme option, then this *is normal*. Most, but *not all*, TV shows have themes available.
-* If you are never getting tv themes, then ensure that you are using the 'plex tv series' agent for your tv library. 
+* If you are never getting tv themes, then ensure that you are using the 'plex tv series' agent for your tv library, and 'Plex Movies' agent for movie libraries. 
 * If you are supplying your own mp3 files for the `/randomthemes` folder, then consider the size of these files. Aim for under 1000kb, by limiting to only 30 seconds and a lower bitrate encoding.
 ### Not getting music when a movie title is displayed (or music repetitive)
 Providing you have enabled the Movie themes option, then there are two choices for music to play with movies. (In either case, if you don't have enough themes, then there will be duplication)
- - Movie themes will play if added to your library folders as theme.mp3
+ - Movie themes will play if added to your library folders as theme.mp3 (using latest Plex TV Series and Movie agents)
  - Provide your own MP3 files. (Set the randomthemes volume mount and add your own MP3's) These will play if no `theme.mp3` present.
- > Adding additional MP3 files to your `randomthemes` folder will decrease potential repitition of music
+ > Adding additional MP3 files to your `randomthemes` folder will decrease the potential for repitition of themes.

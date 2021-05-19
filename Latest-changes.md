@@ -1,5 +1,6 @@
 ### May  - Alpha - v0.8.15 (coming soon)
 * Additional check added for 'rapid' (1-3 second) server restarts that may have happened between the normally scheduled connection checks in the browser. Browser refresh occurs if detected. Whilst this is hard to replicate outside of a dev environment, it is possible for this to occur on very fast host machines. 
+* If the tag line is too big, it will scroll from right to left otherwise, it is centered.
 * 
 
 ### May 18 - Alpha - v0.8.14 

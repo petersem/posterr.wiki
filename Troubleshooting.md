@@ -10,7 +10,8 @@ This indicates that your browser window is too small to display the poster witho
 * If supplying your own mp3 files, reduce these to around 1000kb, or less, per file.
 * If the browser is running remotely, be mindful of the internet connection speed. You may need to reduce the number of slides, art, or turn off themes for remote users.
 ### The poster image looks to be the wrong size
-Posters for Now screening and on-demand, come from your Plex library. Find the media item in your library and update the poster art. 
+* Posters for Now screening and on-demand, come from your Plex library. Find the media item in your library and update the poster art. 
+* Whilst rare, I have seen this for Sonarr too. Unfortunately, we have no control over the Sonarr images.
 ### Missing Sonarr, Radarr, or on-demand slides
 It is possible that Plex, Sonarr, or Radarr may have been unavailable for some reason when Posterr tried to poll them for data. Because data loads for on-demand and coming soon are infrequent, the data may be missing. Whilst this will sort itself out within a day, you can go to settings and click 'save' to force a system restart.
 ### No themes being played

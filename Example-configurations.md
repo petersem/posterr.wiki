@@ -19,7 +19,7 @@ Sonarr Days Ahead: 30
 Sonarr Show Premieres: On
 Radarr Days Ahead: 30
 ```
-> **A note about Sonarr.** Being that shows are generally weekly, if you turn off the `Premieres` option, then setting the `Days ahead` to anything more than a week, will start giving you duplicates for weekly shows (except for the _air date_ text).
+> **A note about Sonarr:** Being that shows are generally weekly, if you turn off the `Premieres` option, then setting the `Days ahead` to anything more than a week, will start giving you duplicates for weekly shows (except for the _air date_ text).
 
 
 

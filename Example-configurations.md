@@ -12,14 +12,14 @@ TV Themes: On
 Movie Themes: On
 Slide Transition: Fade
 Shuffle Slides: On
-Plex Libraries for On-demand Titles: movies,tv shows,anime  _(so 21 slides in total here)_
+Plex Libraries for On-demand Titles: movies,tv shows,anime  *(so 21 slides in total here)*
 Number On-demand: 7
-On-demand Refresh": 15 minutes _(gives me a new set of on-demand slides every 15 minutes)_
+On-demand Refresh": 15 minutes *(gives me a new set of on-demand slides every 15 minutes)*
 Sonarr Days Ahead: 30
 Sonarr Show Premieres: On
 Radarr Days Ahead": 30
 ```
-> *A note about Sonarr.* Being that shows are generally weekly, if you turn off the `Premieres` option, then setting the `Days ahead` to anything more than a week, will start giving you duplicates for weekly shows (except for the _air date_ text).
+> **A note about Sonarr.** Being that shows are generally weekly, if you turn off the `Premieres` option, then setting the `Days ahead` to anything more than a week, will start giving you duplicates for weekly shows (except for the _air date_ text).
 
 
 

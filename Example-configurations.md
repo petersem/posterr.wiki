@@ -14,9 +14,9 @@ TV Themes: On
 Movie Themes: On
 Slide Transition: Fade
 Shuffle Slides: On
-Plex Libraries for On-demand Titles: movies,tv shows,anime  *(so 21 slides in total here)*
+Plex Libraries for On-demand Titles: movies,tv shows,anime  (so 21 slides in total here)
 Number On-demand: 7
-On-demand Refresh": 15 minutes *(gives me a new set of on-demand slides every 15 minutes)*
+On-demand Refresh": 15 minutes (gives me a new set of on-demand slides every 15 minutes)
 Sonarr Days Ahead: 30
 Sonarr Show Premieres: On
 Radarr Days Ahead: 30

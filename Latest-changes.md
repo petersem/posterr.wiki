@@ -1,4 +1,5 @@
 ### May  - Alpha - v0.8.15 (coming soon)
+* Additional check added for 'rapid' (1-3 second) server restarts that may have happened between the normally scheduled checks. Browser refresh occurs if detected. Whilst this is hard to replicate outside of a dev environment, it is possible for this to occur on very fast host machines. 
 * 
 
 ### May 18 - Alpha - v0.8.14 

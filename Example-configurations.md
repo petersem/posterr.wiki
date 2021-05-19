@@ -7,7 +7,6 @@ There are lots of ways you can configure Posterr, but outside of effects and the
 These are the relevant settings that I run on mine:
 ```json
 {
-    "password": "matt",
     "slideDuration": 12,
     "playThemes": "true",
     "genericThemes": "true",

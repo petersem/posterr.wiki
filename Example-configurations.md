@@ -5,23 +5,21 @@ There are lots of ways you can configure Posterr, but outside of effects and the
 * With Radarr, you can set it as far ahead as you want.
 
 These are the relevant settings that I run on mine:
-```json
-{
-    "slideDuration": 12,
-    "playThemes": "true",
-    "genericThemes": "true",
-    "fade": "true",
-    "onDemandLibraries": "movies,tv shows",
-    "numberOnDemand": 10,
-    "onDemandRefresh": 15,
-    "sonarrURL": "http://192.168.1.135:8989",
-    "sonarrCalDays": 30,
-    "sonarrPremieres": "true",
-    "radarrCalDays": 30,
-    "hasArt": "true",
-    "shuffleSlides": "true"
-}
 ```
+Slide Duration: 12 seconds
+Enable Background Artwork: On
+TV Themes: On
+Movie Themes: On
+Slide Transition: Fade
+Shuffle Slides: On
+Plex Libraries for On-demand Titles: movies,tv shows,anime  _(so 21 slides in total here)_
+Number On-demand: 7
+On-demand Refresh": 15 minutes _(gives me a new set of on-demand slides every 15 minutes)_
+Sonarr Days Ahead: 30
+Sonarr Show Premieres: On
+Radarr Days Ahead": 30
+```
+> *A note about Sonarr.* Being that shows are generally weekly, if you turn off the `Premieres` option, then setting the `Days ahead` to anything more than a week, will start giving you duplicates for weekly shows (except for the _air date_ text).
 
 
 

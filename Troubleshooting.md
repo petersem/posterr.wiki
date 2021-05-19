@@ -9,8 +9,6 @@ This indicates that your browser window is too small to display the poster witho
 * Check the `Slide Duration` and the `number on-demand` values. If you have a lot of on-demand titles selected, they can take a little while to download. Try waiting a few seconds after you have changed settings, or refresh the screen. (This is more prevalent with themes, art, slower Plex servers, and larger on-demand numbers) You can also try to reduce the `number of on-demand` slides, along with increasing the `slide duration`. 
 * If supplying your own mp3 files, reduce these to around 1000kb, or less, per file.
 * If the browser is running remotely, be mindful of the internet connection speed. You may need to reduce the number of slides, art, or turn off themes for remote users.
-### Container started but cannot access the app in a browser
-This could be that the default port `3000` is in use already. Try setting it to another port, like 9876.
 ### The poster image looks to be the wrong size
 Posters for Now screening and on-demand, come from your Plex library. Find the media item in your library and update the poster art. 
 ### Missing Sonarr, Radarr, or on-demand slides

@@ -1,6 +1,7 @@
 Welcome to the Posterr wiki!
 
-This is where Posterr progress and documentation will be located. *Please let me know if you find any errors in the doco.*
+This is where Posterr progress and documentation will be located. 
+> *Please* let me know if you find any errors in the doco.
 
 The current plan is that v0.9 will be the official beta. :)
 

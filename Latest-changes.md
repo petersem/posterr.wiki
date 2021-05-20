@@ -6,7 +6,8 @@
 * New Docker Hub repository to support the name change from Poster to `Posterr`
 * Updates to doco and text in the app to support new repo and beta status
 * There will be no more updates made to the old repository, everything will run from the new one
-**Upgrade Process to Beta**
+
+## Upgrade Process to Beta
 - Stop your running version of Poster, and then delete it
 - Go to your Docker folder and rename the 'poster' folder to `posterr`
 - Edit you Docker Compose yaml to have the following changes.

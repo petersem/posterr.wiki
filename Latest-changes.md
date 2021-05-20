@@ -3,7 +3,7 @@
 
 ### May 20 - Beta - v0.9.0)
 * Beta release! Here at last!
-* No Docker Hub repository to support the name change from Poster to `Posterr`
+* New Docker Hub repository to support the name change from Poster to `Posterr`
 * Updates to doco and text in the app to support new repo and beta status
 * There will be no more updates made to the old repository, everything run from the new one
 **Upgrade Process to Beta**

@@ -1,5 +1,9 @@
-### May  - Alpha - v0.8.16 (coming soon)
+### May  - Alpha - v0.??? (coming soon)
 * 
+
+### May 20 - Alpha - v0.8.16 
+* Support for 320px-3500px height screens
+* minor bug fixes
 
 ### May 19 - Alpha - v0.8.15
 * Additional check added for 'rapid' (1-3 second) server restarts that may have happened between the normally scheduled connection checks in the browser. Browser refresh occurs if detected. Whilst this is hard to replicate outside of a dev environment, it is possible for this to occur on very fast host machines. 

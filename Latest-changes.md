@@ -10,7 +10,6 @@
 - Stop your running version of Poster, and then delete it
 - Go to your Docker folder and rename the 'poster' folder to `posterr`
 - Edit you Docker Compose yaml to have the following changes.
-- Do a `docker-compose up -d posterr`
 ```yaml
   posterr:
     image: petersem/posterr
@@ -23,6 +22,7 @@
     ports:
       - 3000:3000
 ```
+- Do a `docker-compose up -d posterr`
 > All settings should be retained and the web client should recover if it is running.
 
 ### May 20 - Alpha - v0.8.16 

@@ -1,5 +1,29 @@
-### May  - Alpha - v0.??? (coming soon)
+### May 20 - Beta - v0.9.1 (coming soon)
 * 
+
+### May 20 - Beta - v0.9.0)
+* Beta release! Here at last!
+* No Docker Hub repository to support the name change from Poster to `Posterr`
+* Updates to doco and text in the app to support new repo and beta status
+* There will be no more updates made to the old repository, everything run from the new one
+**Upgrade Process to Beta**
+- Stop your running version of Poster, and then delete it
+- Go to your Docker folder and rename the 'poster' folder to `posterr`
+- Edit you Docker Compose yaml to have the following changes.
+- Do a `docker-compose up -d posterr`
+```yaml
+  posterr:
+    image: petersem/posterr
+    container_name: posterr
+    environment:
+      TZ: Australia/Brisbane
+    volumes:
+      - ./docker/posterr/randomthemes:/usr/src/app/public/randomthemes
+      - ./docker/posterr/config:/usr/src/app/config
+    ports:
+      - 3000:3000
+```
+> All settings should be retained and the web client should recover if it is running.
 
 ### May 20 - Alpha - v0.8.16 
 * Support for 320px-3500px height screens

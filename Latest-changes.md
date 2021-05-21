@@ -1,6 +1,7 @@
 ### May 20 - Beta - v0.9.1 (coming soon)
 * Supports alternate paths with reverse proxy configurations. Added as container environment variable.
-*
+* Doco and about screen updates
+* 
 
 ### May 20 - Beta - v0.9.0)
 * Beta release! Here at last!

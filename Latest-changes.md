@@ -4,7 +4,7 @@
 * Fix for alternate paths with reverse proxy configurations. Added as a container environment variable. (see DockerHub page for doco updates)
 * Doco and about screen updates
 
-### May 20 - Beta - v0.9.0)
+### May 20 - Beta - v0.9.0
 * Beta release! Here at last!
 * New Docker Hub repository to support the name change from Poster to `Posterr`
 * Updates to doco and text in the app to support new repo and beta status

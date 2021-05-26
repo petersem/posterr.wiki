@@ -1,4 +1,7 @@
-### May - Beta - v0.9.2 (coming soon)
+### May - Beta - v0.9.3 (coming soon)
+* 
+
+### May 26 - Beta - v0.9.2 
 * Set focus on password field for settings-login page.
 * Minor bug fixes.
 * Minor documentation updates (I'm obsessing about doco!).

@@ -3,7 +3,7 @@
 * Minor bug fixes.
 * Minor documentation updates (I'm obsessing about doco!).
 * Does anyone read this?
-* 
+* Supporting package updates
 
 ### May 22 - Beta - v0.9.1 
 * Fix for alternate paths with reverse proxy configurations. Added as a container environment variable. (see DockerHub page for doco updates)

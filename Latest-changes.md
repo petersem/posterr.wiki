@@ -1,5 +1,5 @@
 ### May - Beta - v0.9.3 (coming soon)
-* 
+* Improved transitions by pre-loading first slide when at last. It still flickers once, but is looking better than before
 
 ### May 26 - Beta - v0.9.2 
 * Set focus on password field for settings-login page.

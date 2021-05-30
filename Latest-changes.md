@@ -1,5 +1,10 @@
-### May - Beta - v0.9.4 (coming soon)
+### May - Beta - v0.9.5 (coming soon)
 * 
+
+### May - Beta - v0.9.4
+* Bug fixes
+* Genre filter for on-demand
+* Pin now playing option (hides on-demand/coming soon if something is playing)
 
 ### May - Beta - v0.9.3 
 * Improved transitions by pre-loading the first slide when at last. It still flickers once but is looking better than before, by not flashing a different slide.

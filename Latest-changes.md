@@ -1,8 +1,9 @@
 ### May - Beta - v0.9.6 (coming soon)
 * 
 
-### May - Beta - v0.9.5
+### May 31 - Beta - v0.9.5
 * Bug fixes
+* updated discord link [invite](https://discord.gg/pucjF6j8k9) in readme
 
 ### May - Beta - v0.9.4
 * Bug fixes

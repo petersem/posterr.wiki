@@ -1,5 +1,8 @@
-### May - Beta - v0.9.5 (coming soon)
+### May - Beta - v0.9.6 (coming soon)
 * 
+
+### May - Beta - v0.9.5
+* Bug fixes
 
 ### May - Beta - v0.9.4
 * Bug fixes

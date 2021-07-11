@@ -1,9 +1,13 @@
-### July - Release! - v1.0.0 (coming soon)
-* Dropping generic music theme system (normal movie and show themes remain, when available)
+### July - xxx - vx.x.x (coming soon)
+* Custom title text
+*
+
+### July 11 - Release! - v1.0.0 (coming soon)
+* Dropping generic "custom" music theme system (normal movie and show themes remain, when available)
 * Custom title fonts and settings page changes
-* Rework of settings login page
+* Rework of settings login page (work in progress)
 * Updated documentation pages on wiki, docker hub, and github
-* 
+* Adoption of [semantic versioning](https://semver.org/) 
 
 ### May 31 - Beta - v0.9.5
 * Bug fixes

@@ -22,9 +22,13 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |*Plex token|Token required to access Plex. ([Finding a Plex token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/))|
 
 #### Now Screening
+|Option|Description  |
+|--|--|
 |Pin now screening / now playing|If something is playing, then these are the only slides that will display|
 
 #### On-Demand
+|Option|Description  |
+|--|--|
 |Plex Libraries for On-demand titles|Enter the Plex library name(s) to use for on-demand slides. Comma-seperated if multiple libraries. *(**Leave this blank** if you do not want on-demand slides)* |
 |Number to display |The number of random titles to display, per-library, for on-demand slides (avoid going over 200 _'combined'_ slides for all libraries, or may cause excessive polling on Plex server.)|
 |On-demand refresh period|The refresh period in minutes before a new set of random titles are loaded|

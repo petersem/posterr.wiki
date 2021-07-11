@@ -1,9 +1,11 @@
 ### July - xxx - vx.x.x (coming soon)
-* If the password is removed (only do this if not sharing externally), then you no longer get a login screen for settings. 
-* Custom title text
 *
 
-### July 11 - Release! - v1.0.0 (coming soon)
+### July 12 - v1.1.0 
+* If the password is removed, then you no longer get a login screen for settings. (only do this if not sharing externally)
+* Custom titles text
+
+### July 11 - Release! - v1.0.0 
 * Dropping generic "custom" music theme system (normal movie and show themes remain, when available)
 * Custom title fonts and settings page changes
 * Rework of settings login page (work in progress)

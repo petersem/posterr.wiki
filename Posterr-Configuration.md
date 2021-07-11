@@ -29,6 +29,7 @@ On-Demand
 |Number to display |The number of random titles to display, per-library, for on-demand slides (avoid going over 200 _'combined'_ slides for all libraries, or may cause excessive polling on Plex server.)|
 |On-demand refresh period|The refresh period in minutes before a new set of random titles are loaded|
 |Genres|Lets you filter on-demand titles by genre. (due to a plex query limitation, only the first 2 genres applied to a title are searchable by Posterr|
+
 #### Sonarr Options (v3 only)
 |Option|Description  |
 |--|--|

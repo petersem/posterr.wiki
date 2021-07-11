@@ -1,4 +1,4 @@
-### May - Beta - v1.0.0 (coming soon)
+### July - Beta - v1.0.0 (coming soon)
 * Dropping generic music theme system
 * Custom title fonts and settings page changes
 * Rework of settings login page

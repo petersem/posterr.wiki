@@ -1,5 +1,5 @@
 ### July - Beta - v1.0.0 (coming soon)
-* Dropping generic music theme system
+* Dropping generic music theme system (normal movie and show themes remain, when available)
 * Custom title fonts and settings page changes
 * Rework of settings login page
 * ..

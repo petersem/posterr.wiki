@@ -24,7 +24,7 @@ Following is a description of each setup option. Options with a **'*'** are mand
 #### Now Screening
 |Pin now screening / now playing|If something is playing, then these are the only slides that will display|
 
-On-Demand
+#### On-Demand
 |Plex Libraries for On-demand titles|Enter the Plex library name(s) to use for on-demand slides. Comma-seperated if multiple libraries. *(**Leave this blank** if you do not want on-demand slides)* |
 |Number to display |The number of random titles to display, per-library, for on-demand slides (avoid going over 200 _'combined'_ slides for all libraries, or may cause excessive polling on Plex server.)|
 |On-demand refresh period|The refresh period in minutes before a new set of random titles are loaded|

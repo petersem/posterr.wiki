@@ -4,7 +4,7 @@ Following is a description of each setup option. Options with a **'*'** are mand
 #### General Options
 |Option|Description  |
 |--|--|
-|*Password |Settings page password|
+|Password |Settings page password|
 |*Slide duration|How long (in seconds) a slide will be shown for. (suggest 10-30 seconds)|
 |Enable background artwork|Shows media artwork in a faded background behind the poster|
 |TV themes|`ON / OFF` Enable to play TV theme tunes. (note: some TV themes are unavaible) |
@@ -12,6 +12,8 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Slide Transitions|`Slide / Fade` The slide transition effect.|
 |Shuffle slides|On-demand (slides by libraries), coming soon (Sonarr), and coming soon (Radarr) slides will be shuffled when on. When off, they display in the aforementioned order. 'Now screening/Playing' always displays at the start of the cycle.|
 |Title fonts|Lets you select different fonts to use for the slide title.|
+
+> If you set your password to nothing, then you will not see a login screen for settings. (***Only*** do this for local installs)
 
 #### Plex Options
 |Option|Description  |

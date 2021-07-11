@@ -1,5 +1,8 @@
-### May - Beta - v0.9.6 (coming soon)
-* 
+### May - Beta - v1.0.0 (coming soon)
+* Dropping generic music theme system
+* Custom title fonts and settings page changes
+* Rework of settings login page
+* ..
 
 ### May 31 - Beta - v0.9.5
 * Bug fixes

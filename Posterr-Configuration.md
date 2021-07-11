@@ -11,8 +11,8 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Movie themes|`ON / OFF` Enable to play theme.mp3 file from your movie file (if present), or play random tunes (add your own mp3's)|
 |Slide Transitions|`Slide / Fade` The slide transition effect.|
 |Shuffle slides|On-demand (slides by libraries), coming soon (Sonarr), and coming soon (Radarr) slides will be shuffled when on. When off, they display in the aforementioned order. 'Now screening/Playing' always displays at the start of the cycle.|
-|Title fonts|Lets you select different fonts to use for the slide title.|
-
+|Title fonts|This Lets you select different fonts to use for the slide title.|
+|Alternate Title Text|Allows you to change the text of slide titles. Leave blank for default values.|
 > If you set your password to nothing, then you will not see a login screen for settings. (***Only*** do this for local installs)
 
 #### Plex Options

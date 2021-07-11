@@ -2,7 +2,8 @@
 * Dropping generic music theme system (normal movie and show themes remain, when available)
 * Custom title fonts and settings page changes
 * Rework of settings login page
-* ..
+* Updated documentation pages on wiki, docker hub, and github
+* 
 
 ### May 31 - Beta - v0.9.5
 * Bug fixes

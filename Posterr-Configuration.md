@@ -11,7 +11,8 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Movie themes|`ON / OFF` Enable to play theme.mp3 file from your movie file (if present), or play random tunes (add your own mp3's)|
 |Slide Transitions|`Slide / Fade` The slide transition effect.|
 |Shuffle slides|On-demand (slides by libraries), coming soon (Sonarr), and coming soon (Radarr) slides will be shuffled when on. When off, they display in the aforementioned order. 'Now screening/Playing' always displays at the start of the cycle.|
-> *Important* If you choose to self-host your own mp3 files in the `/randomthemes` directory, then you should limit these to 30 seconds in length and a lower bit rate. (I use [_FFMeg Batch Converter._)](https://sourceforge.net/projects/ffmpeg-batch/) Failing to do this may result in images or themes not loading before the corresponding slide is reached.
+|Title fonts|Lets you select different fonts to use for the slide title.|
+
 #### Plex Options
 |Option|Description  |
 |--|--|
@@ -19,9 +20,15 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |*Server IP|The IP or domain name for plex (exclude http/https)|
 |*Server port|The port Plex uses (default is 32400)|
 |*Plex token|Token required to access Plex. ([Finding a Plex token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/))|
+
+#### Now Screening
+|Pin now screening / now playing|If something is playing, then these are the only slides that will display|
+
+On-Demand
 |Plex Libraries for On-demand titles|Enter the Plex library name(s) to use for on-demand slides. Comma-seperated if multiple libraries. *(**Leave this blank** if you do not want on-demand slides)* |
 |Number to display |The number of random titles to display, per-library, for on-demand slides (avoid going over 200 _'combined'_ slides for all libraries, or may cause excessive polling on Plex server.)|
 |On-demand refresh period|The refresh period in minutes before a new set of random titles are loaded|
+|Genres|Lets you filter on-demand titles by genre. (due to a plex query limitation, only the first 2 genres applied to a title are searchable by Posterr|
 #### Sonarr Options (v3 only)
 |Option|Description  |
 |--|--|

@@ -1,4 +1,5 @@
 ### July - xxx - vx.x.x (coming soon)
+* If the password is removed (only do this if not sharing externally), then you no longer get a login screen for settings. 
 * Custom title text
 *
 

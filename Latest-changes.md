@@ -1,5 +1,10 @@
-### July - xxx - vx.x.x (coming soon)
+### July xx - vx.x.x (coming soon)
 *
+
+### July 12 - v1.2.0
+* Added 5 additional fonts
+* Ordered fonts by name on the settings page
+* minor bug fixes
 
 ### July 12 - v1.1.0 
 * If the password is removed, then you no longer get a login screen for settings. (only do this if not sharing externally)

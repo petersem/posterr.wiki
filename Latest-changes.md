@@ -1,6 +1,9 @@
 ### July xx - vx.x.x (coming soon)
 *
 
+### July 16 - v1.3.0
+* Customisable colours for title, tagline, and background
+
 ### July 12 - v1.2.0
 * Added 5 additional fonts
 * Ordered fonts by name on the settings page

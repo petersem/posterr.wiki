@@ -1,5 +1,8 @@
-### July xx - vx.x.x (coming soon)
-*
+### July xx - v1.4.0 (coming soon)
+* Finally fixed the vertical alignment for the title text. Should look much better on most screens now
+* Option to enable/disable Now Showing, On-demand, Sonarr, and Radarr. So for example, you could just showcase library titles from on-demand.
+* Setting page UI improvements
+* 
 
 ### July 16 - v1.3.0
 * Customisable colours for title, tagline, and background

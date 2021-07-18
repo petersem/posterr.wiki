@@ -1,7 +1,7 @@
 ### July xx - v1.6.0 (coming soon)
 * 
 
-### July 19 - v1.5.0 (coming soon)
+### July 19 - v1.5.0
 * Minor label changes on settings page
 * Filter Now Screening by: Remote connections, local connections, player device name, user name. (These filters are cumulative)
 > **IMPORTANT NOTE ON UPGRADES FROM v1.4.0**

@@ -1,5 +1,6 @@
 ### July xx - v1.5.0 (coming soon)
-* 
+* Minor label changes on settings page
+*
 
 ### July 18 - v1.4.0
 * Finally fixed the vertical alignment for the title text. Should look much better on most screens now

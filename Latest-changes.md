@@ -6,7 +6,7 @@
 * Option to enable/disable Now Showing, On-demand, Sonarr, and Radarr. So for example, you could just showcase library titles from on-demand.
 * Setting page UI improvements
 > **IMPORTANT NOTE ON UPGRADES**
-> Go to settings and enable 'Now Screening', 'On-demand', 'Sonarr', and 'Radarr'.
+> - Go to settings and enable 'Now Screening', 'On-demand', 'Sonarr', and 'Radarr'.
 
 ### July 16 - v1.3.0
 * Customisable colours for title, tagline, and background

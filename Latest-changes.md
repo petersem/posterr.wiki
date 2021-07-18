@@ -1,13 +1,16 @@
-### July xx - v1.5.0 (coming soon)
+### July xx - v1.6.0 (coming soon)
+* 
+
+### July 19 - v1.5.0 (coming soon)
 * Minor label changes on settings page
 * Filter Now Screening by: Remote connections, local connections, player device name, user name. (These filters are cumulative)
+> **IMPORTANT NOTE ON UPGRADES FROM v1.4.0**
+> - You _may_ need to disable 'Now Screening', 'On-demand', 'Sonarr', and 'Radarr', if you had any of these previously disabled. 
 
 ### July 18 - v1.4.0
 * Finally fixed the vertical alignment for the title text. Should look much better on most screens now
 * Option to enable/disable Now Showing, On-demand, Sonarr, and Radarr. So for example, you could just showcase library titles from on-demand.
 * Setting page UI improvements
-> **IMPORTANT NOTE ON UPGRADES**
-> - Go to settings and enable 'Now Screening', 'On-demand', 'Sonarr', and 'Radarr'.
 
 ### July 16 - v1.3.0
 * Customisable colours for title, tagline, and background

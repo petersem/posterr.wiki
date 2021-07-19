@@ -1,4 +1,5 @@
 ### July xx - v1.6.0 (coming soon)
+* On-demand options to hide the title and/or footer. If you hide both, then the poster will display full-screen. (note that the poster is then clickable to go to the settings page.
 * 
 
 ### July 19 - v1.5.1

@@ -1,6 +1,7 @@
 ### July xx - v1.6.0 (coming soon)
 * On-demand options to hide the title and/or footer. If you hide both, then the poster will display full-screen. (note that the poster is then clickable to go to the settings page)
 * Fixed bug where disabled features were not actually being disabled. (oops!)
+* Clicking the poster or title will now take you to the settings page.
 > Hiding only the title OR footer will not change the size of the poster displayed. This is to keep things looking consistent between slide transitions. 
 
 ### July 19 - v1.5.1

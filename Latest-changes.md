@@ -2,7 +2,8 @@
 *
 
 ### July 19 - v1.6.0 
-* On-demand options to hide the title and/or footer. If you hide both, then the poster will display full-screen. (note that the poster is then clickable to go to the settings page. In this mode, the mouse is also hidden as there is no footer section.)
+* The poster is now clickable/tapable to go to the settings page. 
+* On-demand options to hide the title and/or footer. If you hide both, then the poster will display full-screen. (In this mode, the mouse is also hidden as there is no footer section.)
 > This is a great option if you want to just showcase your existing library. Just hide Now Showing, Sonarr, and Radarr.
 * Fixed bug where disabled features were not actually being disabled. (oops!)
 * Clicking the poster or title will now take you to the settings page.

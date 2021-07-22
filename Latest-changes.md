@@ -1,5 +1,11 @@
 ### July xx - v1.7.0 (coming soon)
-*
+* Custom posters (600x900), custom background art, and custom themes
+* Changed custom background colours to only apply if the background art option is disabled.
+* Minor bug fixes
+* Updated no-content screen to always be black, regardless of background colour settings
+* Readme updates
+* 
+
 
 ### July 19 - v1.6.0 
 * The poster is now clickable/tapable to go to the settings page. 

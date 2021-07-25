@@ -35,7 +35,7 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Enabled|Enable or disable custom pictures|
 |Theme Folder|Select the default or other folders (if you have added these)|
 
-> **Details for custom pictures** are HERE
+> **Details for custom pictures** are [HERE](https://github.com/petersem/posterr/wiki/Configuring-Custom-Pictures)
 
 #### Now Screening
 |Option|Description  |

@@ -1,6 +1,9 @@
 ### July xx - v1.8.0 (coming soon)
 * 
 
+### July 25 - v1.7.1 
+* Minor bug fix
+
 ### July 25 - v1.7.0 
 * Custom posters (600x900), custom background art, and custom themes
 * Changed custom background colours to only apply if the background art option is disabled.

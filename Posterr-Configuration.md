@@ -8,9 +8,15 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |*Slide duration|How long (in seconds) a slide will be shown for. (suggest 10-30 seconds)|
 |Enable background artwork|Shows media artwork in a faded background behind the poster|
 |TV themes|`ON / OFF` Enable to play TV theme tunes. (note: some TV themes are unavaible) |
-|Movie themes|`ON / OFF` Enable to play theme.mp3 file from your movie file (if present), or play random tunes (add your own mp3's)|
+|Movie themes|`ON / OFF` Enable to play theme.mp3 file from your movie file (if present)|
+|Custom picture themes|`ON / OFF` Enable to play themes and fx for custom picture (if present)|
 |Slide Transitions|`Slide / Fade` The slide transition effect.|
 |Shuffle slides|On-demand (slides by libraries), coming soon (Sonarr), and coming soon (Radarr) slides will be shuffled when on. When off, they display in the aforementioned order. 'Now screening/Playing' always displays at the start of the cycle.|
+
+#### UI Customisations
+|Option|Description  |
+|--|--|
+|Colours|Select custom colours for Title, Tagline, and Background|
 |Title fonts|This Lets you select different fonts to use for the slide title.|
 |Alternate Title Text|Allows you to change the text of slide titles. Leave blank for default values.|
 > If you set your password to nothing, then you will not see a login screen for settings. (***Only*** do this for local installs)
@@ -23,6 +29,14 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |*Server port|The port Plex uses (default is 32400)|
 |*Plex token|Token required to access Plex. ([Finding a Plex token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/))|
 
+#### Custom Pictures
+|Option|Description  |
+|--|--|
+|Enabled|Enable or disable custom pictures|
+|Theme Folder|Select the default or other folders (if you have added these)|
+
+> **Details for custom pictures** are HERE
+
 #### Now Screening
 |Option|Description  |
 |--|--|
@@ -31,7 +45,7 @@ Following is a description of each setup option. Options with a **'*'** are mand
 #### On-Demand
 |Option|Description  |
 |--|--|
-|Plex Libraries for On-demand titles|Enter the Plex library name(s) to use for on-demand slides. Comma-seperated if multiple libraries. *(**Leave this blank** if you do not want on-demand slides)* |
+|Plex Libraries for On-demand titles|Enter the Plex library name(s) to use for on-demand slides. Comma-separated if multiple libraries. *(**Leave this blank** if you do not want on-demand slides)* |
 |Number to display |The number of random titles to display, per-library, for on-demand slides (avoid going over 200 _'combined'_ slides for all libraries, or may cause excessive polling on Plex server.)|
 |On-demand refresh period|The refresh period in minutes before a new set of random titles are loaded|
 |Genres|Lets you filter on-demand titles by genre. (due to a plex query limitation, only the first 2 genres applied to a title are searchable by Posterr|

@@ -13,13 +13,14 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Slide Transitions|`Slide / Fade` The slide transition effect.|
 |Shuffle slides|On-demand (slides by libraries), coming soon (Sonarr), and coming soon (Radarr) slides will be shuffled when on. When off, they display in the aforementioned order. 'Now screening/Playing' always displays at the start of the cycle.|
 
+> **If** you set your password to nothing, then you will not see a login screen for settings. (***Only*** do this for local installs)
+
 #### UI Customisations
 |Option|Description  |
 |--|--|
 |Colours|Select custom colours for Title, Tagline, and Background|
 |Title fonts|This Lets you select different fonts to use for the slide title.|
 |Alternate Title Text|Allows you to change the text of slide titles. Leave blank for default values.|
-> If you set your password to nothing, then you will not see a login screen for settings. (***Only*** do this for local installs)
 
 #### Plex Options
 |Option|Description  |

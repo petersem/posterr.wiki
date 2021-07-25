@@ -8,8 +8,7 @@
 * Updated no-content screen to always be black, regardless of background colour settings
 * Readme updates
 
-> ** THIS WILL REQUIRE AN UPDATE TO YOUR DOCKER-COMPOSE.YAML
-> If you want to make use of the custom pictures feature.
+> ** THIS WILL REQUIRE AN UPDATE TO YOUR DOCKER-COMPOSE.YAML (If you want to make use of the custom pictures feature)
 
 
 ### July 19 - v1.6.0 

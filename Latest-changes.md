@@ -1,10 +1,15 @@
-### July xx - v1.7.0 (coming soon)
+### July xx - v1.8.0 (coming soon)
+* 
+
+### July 25 - v1.7.0 
 * Custom posters (600x900), custom background art, and custom themes
 * Changed custom background colours to only apply if the background art option is disabled.
 * Minor bug fixes
 * Updated no-content screen to always be black, regardless of background colour settings
 * Readme updates
-* 
+
+> ** THIS WILL REQUIRE AN UPDATE TO YOUR DOCKER-COMPOSE.YAML
+> If you want to make use of the custom pictures feature.
 
 
 ### July 19 - v1.6.0 

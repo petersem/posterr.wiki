@@ -1,7 +1,7 @@
 ### July xx - v1.9.0 (coming soon)
 * 
 
-### July 26 - v1.8.1 
+### July 27 - v1.8.1 
 * minor bug fix
 
 ### July 26 - v1.8.0 

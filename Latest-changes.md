@@ -1,6 +1,9 @@
 ### July xx - v1.9.0 (coming soon)
 * 
 
+### July 26 - v1.8.1 
+* minor bug fix
+
 ### July 26 - v1.8.0 
 * When 'Pin Now Screening' enabled, slides will jump to the now screening, no matter how many other slides you have left to play
 * When 'Pin now screening' enabled AND only title is playing, theme music will be disabled. (otherwise it keeps chopping and restarting)

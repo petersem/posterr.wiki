@@ -3,6 +3,7 @@
 * Minor bug fixes
 * Readarr integration for e-books. (Experimental) Available book data and API's are not great. This feature may not stay. Please voice your feedback on Discord. (Also let me know if you think On-Demand slides should include existing e-books from your calibre library)
 * Tips/Message feature added to settings page.
+* Debug page modified to include settings display for Readarr, along with a test option.
 
 #### Readarr integration issues
 * A re-release of an old book in a new format, is considered a 'new release' and will get a new ISBN. Hence, will show up in the list.

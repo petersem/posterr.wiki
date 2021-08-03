@@ -1,5 +1,18 @@
-### July xx - v1.9.0 (coming soon)
-* 
+### August xx - v1.10.0 (coming soon)
+* Consolidation of features for Docker and packaged binary releases
+* Minor bug fixes
+* Readarr integration for e-books. (Experimental) Available book data and API's are not great. This feature may not stay. Please voice your feedback on Discord. (Also let me know if you think On-Demand slides should include existing e-books from your calibre library)
+* Tips/Message feature added to settings page.
+
+#### Readarr integration issues
+* A re-release of an old book in a new format, is considered a 'new release' and will get a new ISBN. Hence, will show up in the list.
+* Cover art is not obtainable from Readarr, and must be searched for on Amazon, Google Books, and Open Library (Goodreads have shut down their API)
+* Cover art is acceptable on Amazon however, art from Google Books and OpenLibrary is much lower quality. (Some covers will not look great)
+* Future releases do not always have an ISBN, and hence a cover cannot be searched for. 
+* Cover art searches are slow, as pictures are scraped from matching web pages. Expect delays in initialisation times.
+
+### July 28 - v1.9.0
+* Executable package release only (docker release latest is still v1.8.1
 
 ### July 27 - v1.8.1 
 * minor bug fix

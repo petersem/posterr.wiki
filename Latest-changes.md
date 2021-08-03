@@ -2,7 +2,7 @@
 * Consolidation of features for Docker and packaged binary releases
 * Minor bug fixes
 * Readarr integration for e-books. (Experimental) Available book data and API's are not great. This feature may not stay. Please voice your feedback on Discord. (Also let me know if you think On-Demand slides should include existing e-books from your calibre library)
-* Tips/Message feature added to settings page.
+* Out of date version/Message feature added to settings page.
 * Debug page modified to include settings display for Readarr, along with a test option.
 * Fixed bug on settings page, where validation messages were not showing
 

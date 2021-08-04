@@ -3,6 +3,7 @@
 
 ### August 4 - v1.10.1 
 * Disabling readarr due to issue accross all platforms
+* Binares located [here](https://github.com/petersem/posterr/releases/tag/1.10.1)
 
 ### August 4 - v1.10.0
 * Consolidation of code for Docker and packaged binary releases
@@ -11,7 +12,6 @@
 * Out of date version/Message feature added to settings page.
 * Debug page modified to include settings display for Readarr, along with a test option.
 * Fixed bug on settings page, where validation messages were not showing
-* Published 1.10.0 binaries [Here](https://github.com/petersem/posterr/releases/tag/1.10.0)
 
 #### Readarr integration issues
 * **Docker environments only**

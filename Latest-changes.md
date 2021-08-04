@@ -7,6 +7,7 @@
 * Fixed bug on settings page, where validation messages were not showing
 
 #### Readarr integration issues
+* **Docker environments only**
 * A re-release of an old book in a new format, is considered a 'new release' and will get a new ISBN. Hence, will show up in the list.
 * Cover art is not obtainable from Readarr, and must be searched for on Amazon, Google Books, and Open Library (Goodreads have shut down their API)
 * Cover art is acceptable on Amazon however, art from Google Books and OpenLibrary is much lower quality. (Some covers will not look great)

@@ -1,6 +1,10 @@
 ### August xx - v1.x.x (coming soon)
 * 
 
+### August 4 - v1.10.2 
+* Readarr integration restored. - Now using data only from Readarr, so functionality and performance should be fast and much the same as Sonarr and Radarr. The only downsides are that sometimes there are no images available yet, and available image quality is not always perfect.
+* New binary packages created for 1.10.2 [HERE](https://github.com/petersem/posterr/releases/tag/1.10.2)
+
 ### August 4 - v1.10.1 
 * Disabling readarr due to issue accross all platforms
 * Binares located [here](https://github.com/petersem/posterr/releases/tag/1.10.1)

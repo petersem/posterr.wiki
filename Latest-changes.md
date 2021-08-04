@@ -8,7 +8,7 @@
 * Out of date version/Message feature added to settings page.
 * Debug page modified to include settings display for Readarr, along with a test option.
 * Fixed bug on settings page, where validation messages were not showing
-* Published 1.10.0 binaries [Here](https://github.com/petersem/posterr/wiki/Configuring-Custom-Pictures)
+* Published 1.10.0 binaries [Here](https://github.com/petersem/posterr/releases/tag/1.10.0)
 
 #### Readarr integration issues
 * **Docker environments only**

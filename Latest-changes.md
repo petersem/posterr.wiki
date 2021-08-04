@@ -1,6 +1,9 @@
 ### August xx - v1.x.x (coming soon)
 * 
 
+### August 4 - v1.10.1 
+* Disabling readarr due to issue accross all platforms
+
 ### August 4 - v1.10.0
 * Consolidation of code for Docker and packaged binary releases
 * Minor bug fixes

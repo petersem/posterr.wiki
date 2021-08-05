@@ -54,13 +54,19 @@ Following is a description of each setup option. Options with a **'*'** are mand
 #### Sonarr Options (v3 only)
 |Option|Description  |
 |--|--|
-|Sonarr token|The Sonarr API key required for accessing Sonarr. *(**Leave this blank** if you do not want coming soon TV titles to show)*|
+|Sonarr token|The Sonarr API key required for accessing Sonarr.|
 |Sonarr url|The full URL and Port for your Sonarr installation.|
 |Days ahead|The number of days to look ahead in the Sonarr calendar for titles. Set this low number, like `3-5`, if `Show Premieres` is off. Alternatively, up to `60+` days is fine if on.|
 |Show premieres|`ON / OFF` Only season premieres will be shown |
 #### Radarr Options
 |Option|Description  |
 |--|--|
-|Radarr token|The Radarr API key required for accessing Radarr. *(**Leave this blank** if you do not want coming soon Movie titles to show)*|
+|Radarr token|The Radarr API key required for accessing Radarr.|
 |Radarr url|The full URL and Port for your Radarr installation.|
 |Days ahead|The number of days to look ahead in the Radarr calendar for titles.|
+#### Readarr Options
+|Option|Description  |
+|--|--|
+|Readarr token|The Readarr API key required for accessing Readarr.|
+|Readarr url|The full URL and Port for your Readarr installation.|
+|Days ahead|The number of days to look ahead in the Readarr calendar for books.|

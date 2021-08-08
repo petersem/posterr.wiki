@@ -3,7 +3,8 @@
 * Updated readme.md file for installation and update processes
 * Sleep schedule feature
 * New binary packages created [HERE](https://github.com/petersem/posterr/releases)
-* 
+* Forced rounding of audience ratings, to stop fractions being displayed on some browsers. 
+*
 
 ### August 4 - v1.10.2 
 * Readarr integration restored. - Now using data only from Readarr, so functionality and performance should be fast and much the same as Sonarr and Radarr. The only downsides are that sometimes there are no images available yet, and available image quality is not always perfect.

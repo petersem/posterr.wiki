@@ -12,6 +12,10 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Custom picture themes|`ON / OFF` Enable to play themes and fx for custom picture (if present)|
 |Slide Transitions|`Slide / Fade` The slide transition effect.|
 |Shuffle slides|On-demand (slides by libraries), coming soon (Sonarr), and coming soon (Radarr) slides will be shuffled when on. When off, they display in the aforementioned order. 'Now screening/Playing' always displays at the start of the cycle.|
+
+#### Sleep Timer
+|Option|Description  |
+|--|--|
 |Enable sleep timer|This will allow screen to be blanks and background jobs to be suspended|
 |Sleep start time|Set the time to start the sleep timer. (24 hour time hh:mm)|
 |Sleep end time|Set the time to end the sleep timer. (24 hour time hh:mm)|

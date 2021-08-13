@@ -4,6 +4,7 @@
 ### August 13 - v1.11.0
 * Binary files now production ready, and version aligned with Docker version
 * Updated readme.md file for installation and update processes
+* Fixed poster not always showing for Sonarr coming soon slides.
 * Sleep schedule feature
 * New binary packages created [HERE](https://github.com/petersem/posterr/releases)
 * Forced rounding of audience ratings, to stop fractions being displayed on some browsers. 

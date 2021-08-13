@@ -6,6 +6,7 @@
 * Forced rounding of audience ratings, to stop fractions being displayed on some browsers. 
 * Alternate text option added for E-books
 * Allow passing port number to binaries. (e.g 'posterr-win 6969')
+* Allow passing port number and basepath to binaries. (e.g 'posterr-win 6969 /posterr')
 * Fixed custom fonts not displaying in binaries
 * Configuration documentation updated
 * Readme updated

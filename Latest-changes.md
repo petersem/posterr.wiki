@@ -1,5 +1,7 @@
-### August xx - v1.n.n (coming soon)
-*
+### August xx - v1.12.0 (coming soon)
+* Disabled live TV from triggering posters for now screening. (This was never actually tested or implemented specifically. Will look at this later to see if it is something I can actually add back in)
+* Triva feature implemented (I am having a few problems getting the layout just right for this. Please let me know if it does not look right on your screen)
+* 
 
 ### August 13 - v1.11.0
 * Binary files now production ready, and version aligned with Docker version

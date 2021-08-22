@@ -1,9 +1,11 @@
-### August xx - v1.12.0 (coming soon)
+### August xx - v1.x.x (coming soon)
+*
+
+### August 23 - v1.12.0
 * Disabled live TV from triggering posters for now screening. (This was never actually tested or implemented specifically. Will look at this later to see if it is something I can actually add back in)
-* 'Triva Quiz' feature implemented (I am having a few problems getting the layout just right for this. Please let me know if it does not look right on your screen)
+* 'Triva Quiz' feature implemented (Let me know if there are any layout issues for your screen size)
 * Fix for coming soon showing art instead of poster
-* Fix to not show coming soon titles if already grabbed
-* 
+* Fix for showing coming soon titles if already grabbed
 
 ### August 13 - v1.11.0
 * Binary files now production ready, and version aligned with Docker version

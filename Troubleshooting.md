@@ -1,6 +1,6 @@
 Should you encounter a problem, it may be listed here:
 ### Container not starting
-Check your yaml against what is in the example here. It could be as simple as a formatting issue with spaces or tabs. (tabs not allowed in yaml) 
+Check your YAML against what is in the example here. It could be as simple as a formatting issue with spaces or tabs. (tabs not allowed in YAML) 
 ### Container crashing after start
 Check the container logs and see what they say. Ensure that there are no firewalls enabled that are blocking docker bridge networks, or access to Plex, Sonarr, and Radarr. 
 ### Red bar at the top of the screen
@@ -15,10 +15,17 @@ This indicates that your browser window is too small to display the poster witho
 * Whilst rare, I have seen this for Sonarr too. Unfortunately, we have no control over the Sonarr images.
 ### No themes being played
 * Provided that you have enabled the TV theme option, then this *is normal*. Most, but *not all*, TV shows have themes available.
-* If you are never getting tv themes, then ensure that you are using the 'plex tv series' agent for your tv library, and 'Plex Movies' agent for movie libraries. 
-* If you are supplying your own mp3 files for the `/randomthemes` folder, then consider the size of these files. Aim for under 1000kb, by limiting to only 30 seconds and a lower bitrate encoding.
-### Not getting music when a movie title is displayed (or music repetitive)
-Providing you have enabled the Movie themes option, then there are two choices for music to play with movies. (In either case, if you don't have enough themes, then there will be duplication)
- - Movie themes will play if added to your library folders as theme.mp3 (using latest Plex TV Series and Movie agents)
- - Provide your own MP3 files. (Set the randomthemes volume mount and add your own MP3's) These will play if no `theme.mp3` present.
- > Adding additional MP3 files to your `randomthemes` folder will decrease the potential for repitition of themes.
+* If you are never getting TV themes, then ensure that you are using the 'Plex TV series' agent for your TV library, and 'Plex Movies' agent for movie libraries. 
+### Not getting music when a movie title is displayed
+Providing you have enabled the Movie themes option, then movie themes will play if added to your library folders as theme.mp3 (using the latest Plex TV Series and Movie agents)
+### Getting trivia errors in logs
+The trivia system uses a session token to get questions from the Open Trivia DB API. The session token is used to ensure that unique questions are returned as often as possible. If all the unique questions are exhausted, or the session token has expired (after 6 hours on inactivity), then an error code is returned. Posterr will then try to access the OTDB again with a new session token after one minute. The follow error and message sequence is fine, and can be ignored if everything recovers. 
+```
+24/08/2021, 12:47:40 am *Trivia questions: Error: Open Trivia DB - All unique results returned. New token required
+✘✘ WARNING ✘✘ - Next Trivia query will run in 1 minute.
+✅ Got OTDB session token: 9b4b74afb11f251eb0c64b543933e39bd6ee09ca532bc095adabb525838ee5d0
+24/08/2021, 12:48:42 am Trivia categories and questions added
+✅ Trivia connection restored - defualt poll timers restored
+```
+You can minimise this happening by reducing the number of questions you return or the frequency that questions are refreshed.
+

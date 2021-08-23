@@ -84,3 +84,6 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Trivia timer|This is the number of seconds for the countdown for each question, until the answer is displayed|
 |Number of questions|This is the number of questions that will display for `each` trivia category you select|
 |Question categories|Select the trivia question categories that you wish to display|
+|Question refresh frequency|How often, in minutes, that a new set of questions will be retrieved|
+
+> If you wish to add new questions, register at the [Open Trivia DB](https://opentdb.com/) and add as many as you want. (Please note that I am not affiliated with this site, and I have no control over the time it takes for question approval)

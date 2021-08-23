@@ -77,3 +77,10 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Readarr token|The Readarr API key required for accessing Readarr.|
 |Readarr url|The full URL and Port for your Readarr installation.|
 |Days ahead|The number of days to look ahead in the Readarr calendar for books.|
+#### Trivia Options
+|Option|Description  |
+|--|--|
+|Enabled Switch|Enables or disables the trivia feature|
+|Trivia timer|This is the number of seconds for the countdown for each question, until the answer is displayed|
+|Number of questions|This is the number of questions that will display for `each` trivia category you select|
+|Trivia categories|Select the trivia question categories that you wish to display|

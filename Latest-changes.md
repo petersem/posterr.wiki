@@ -4,7 +4,8 @@
 * Fixed version check code (minor bug)
 * Added session token to trivia requests. Which will greatly reduce the chance of duplicates whilst unique questions are available
 * Fade-in and fade-out of theme music.
-* 
+* Added option to select how often to refresh trivia questions
+*
 
 ### August 23 - v1.12.0
 * Disabled live TV from triggering posters for now screening. (This was never actually tested or implemented specifically. Will look at this later to see if it is something I can actually add back in)

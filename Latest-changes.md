@@ -2,7 +2,7 @@
 * Updated debug page to show all non-sensitive settings.
 * Added open trivia db test to debug page
 * Fixed version check code (minor bug)
-* Added session token to trivia requests. Which will greatly reduce the chance of duplicates whilst unique questions are available
+* Added session token to trivia requests. Which will greatly reduce the chance of duplicates whilst unique questions are available (when refreshed)
 * Fade-in and fade-out of theme music.
 * Added option to select how often to refresh trivia questions
 * Added custom text for trivia question titles

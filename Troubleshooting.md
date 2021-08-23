@@ -17,7 +17,7 @@ This indicates that your browser window is too small to display the poster witho
 * Provided that you have enabled the TV theme option, then this *is normal*. Most, but *not all*, TV shows have themes available.
 * If you are never getting TV themes, then ensure that you are using the 'Plex TV series' agent for your TV library, and 'Plex Movies' agent for movie libraries. 
 ### Not getting music when a movie title is displayed
-Providing you have enabled the Movie themes option, then movie themes will play if added to your library folders as theme.mp3 (using the latest Plex TV Series and Movie agents)
+Providing you have enabled the Movie themes option, then movie themes will play if added to your library folders as theme.mp3 (using the latest Plex TV Series and Movie agents, along with `use local assets` being enabled in the library settings)
 ### Getting trivia errors in logs
 The trivia system uses a session token to get questions from the Open Trivia DB API. The session token is used to ensure that unique questions are returned as often as possible. If all the unique questions are exhausted, or the session token has expired (after 6 hours on inactivity), then an error code is returned. Posterr will then try to access the OTDB again with a new session token after one minute. The follow error and message sequence is fine, and can be ignored if everything recovers. 
 ```

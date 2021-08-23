@@ -83,4 +83,4 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Enabled Switch|Enables or disables the trivia feature|
 |Trivia timer|This is the number of seconds for the countdown for each question, until the answer is displayed|
 |Number of questions|This is the number of questions that will display for `each` trivia category you select|
-|Trivia categories|Select the trivia question categories that you wish to display|
+|Question categories|Select the trivia question categories that you wish to display|

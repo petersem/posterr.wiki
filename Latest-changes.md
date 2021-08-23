@@ -6,6 +6,8 @@
 * Fade-in and fade-out of theme music.
 * Added option to select how often to refresh trivia questions
 * Added custom text for trivia question titles
+* Updated readme pictures
+* Updated configuration documentation in GitHub wiki
 * 
 
 ### August 23 - v1.12.0

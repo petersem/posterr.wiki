@@ -9,6 +9,7 @@
 * Updated readme pictures
 * Updated configuration documentation in GitHub wiki [doco](https://github.com/petersem/posterr/wiki/Posterr-Configuration)
 * Updated troubleshoot page [here](https://github.com/petersem/posterr/wiki/Troubleshooting)
+* Added preload attribute to audio themes in hope of better responses
 * 
 
 ### August 23 - v1.12.0

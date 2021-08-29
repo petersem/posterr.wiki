@@ -1,4 +1,7 @@
-### August xx - v1.13.0 (coming soon)
+### August xx - v1.14.0 (coming soon)
+*
+
+### August 30 - v1.13.0
 * Updated debug page to show all non-sensitive settings.
 * Added open trivia db test to debug page
 * Fixed version check code (minor bug)
@@ -11,7 +14,7 @@
 * Added preload attribute to audio themes in hope of better responses
 * Fade-in and fade-out of theme tunes
 * Bitrate display added to now playing for music
-*
+* Dependant package updates
 
 ### August 23 - v1.12.0
 * Disabled live TV from triggering posters for now screening. (This was never actually tested or implemented specifically. Will look at this later to see if it is something I can actually add back in)

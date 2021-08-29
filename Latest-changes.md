@@ -10,6 +10,7 @@
 * Updated troubleshoot page [here](https://github.com/petersem/posterr/wiki/Troubleshooting)
 * Added preload attribute to audio themes in hope of better responses
 * Fade-in and fade-out of theme tunes
+* Bitrate display added to now playing for music
 *
 
 ### August 23 - v1.12.0

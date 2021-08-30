@@ -1,5 +1,8 @@
 ### August xx - v1.14.0 (coming soon)
-*
+* Fix bug where theme tunes still play when sleep mode active
+* Optional feature to disable all clickable links to settings page (must type in /settings in add bar)
+* Theater mode - Forces poster to sleep if anything is playing (Requires now screening to also be enabled)
+* 
 
 ### August 30 - v1.13.0
 * Updated debug page to show all non-sensitive settings.

@@ -1,4 +1,5 @@
 ### September xx - v1.15.0 (coming soon)
+* Tuned theme fade-in timings to improve effect
 *
 
 ### August 31 - v1.14.0

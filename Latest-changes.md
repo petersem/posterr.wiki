@@ -4,7 +4,7 @@
 * Theatre mode - Forces Posterr to sleep if anything is playing (Requires now screening to also be enabled)
 * updated readme
 * update configuration pages in wiki
-* Option to hide user name display on Now Screening
+* Option to hide user information on Now Screening slides
 *
 
 > Removing clickable links to settings is a useful feature when sharing Posterr with multiple users. Hiding user names is also prudent, so users do not see each others identifying details. 

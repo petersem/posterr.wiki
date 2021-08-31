@@ -1,7 +1,7 @@
 ### August xx - v1.14.0 (coming soon)
 * Fix bug where theme tunes still play when sleep mode active
-* Optional feature to disable all clickable links to settings page (must type in /settings in add bar)
-* Theater mode - Forces poster to sleep if anything is playing (Requires now screening to also be enabled)
+* Optional feature to disable all clickable links to settings page (must type in /settings in the address bar)
+* Theatre mode - Forces poster to sleep if anything is playing (Requires now screening to also be enabled)
 * updated readme
 * update config pages in wiki
 *
@@ -23,7 +23,7 @@
 
 ### August 23 - v1.12.0
 * Disabled live TV from triggering posters for now screening. (This was never actually tested or implemented specifically. Will look at this later to see if it is something I can actually add back in)
-* 'Triva Quiz' feature implemented (Let me know if there are any layout issues for your screen size)
+* 'Trivia Quiz' feature implemented (Let me know if there are any layout issues for your screen size)
 * Fix for coming soon showing art instead of poster
 * Fix for showing coming soon titles if already grabbed.
 
@@ -47,8 +47,8 @@
 * New binary packages created for 1.10.2 [HERE](https://github.com/petersem/posterr/releases)
 
 ### August 4 - v1.10.1 
-* Disabling readarr due to issue accross all platforms
-* Binares located [here](https://github.com/petersem/posterr/releases/tag/1.10.1)
+* Disabling Readarr due to issue across all platforms
+* Binaries located [here](https://github.com/petersem/posterr/releases/tag/1.10.1)
 
 ### August 4 - v1.10.0
 * Consolidation of code for Docker and packaged binary releases
@@ -231,7 +231,7 @@
 * bugfixes
 * Added a debug page to the settings menu to assist with remote debugging
 
-### Apr 28 - Alpha - v0.8.6 (coming soon)
+### Apr 28 - Alpha - v0.8.6 
 * Improved error handling on settings load / save 
 * Changed settings read/save to synchronous calls as async calls were causing conflicts
 

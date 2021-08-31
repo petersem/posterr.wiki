@@ -5,9 +5,8 @@
 * Updated readme
 * Update Posterr configuration pages in wiki
 * Option to hide user information on Now Screening slides
-*
 
-> Removing clickable links to settings is a useful feature when sharing Posterr with multiple users. Hiding user names is also prudent, so users do not see each others identifying details. 
+> Removing clickable links to settings is a useful feature when sharing Posterr with multiple users. Hiding user details on Now Screening, is also prudent in this use case.
 
 ### August 30 - v1.13.0
 * Updated debug page to show all non-sensitive settings.

@@ -51,6 +51,11 @@ Following is a description of each setup option. Options with a **'*'** are mand
 |Option|Description  |
 |--|--|
 |Pin now screening / now playing|If something is playing, then these are the only slides that will display|
+|Hide user info|Hides user and device names in Now Screening details|
+|Filter by device(s)|Specify devices that you only want displayed (comma separated)|
+|Filter by user(s)|Filter by user names (comma separated)|
+|Network boundary - Local|Show local devices|
+|Network boundary - Remote|Show remote devices|
 
 #### On-Demand
 |Option|Description  |

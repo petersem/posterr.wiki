@@ -1,4 +1,7 @@
-### August xx - v1.14.0 (coming soon)
+### September xx - v1.15.0 (coming soon)
+*
+
+### August 31 - v1.14.0
 * Fix bug where theme tunes still play when sleep mode active
 * Optional feature to disable all clickable links to settings page (must type in /settings in the address bar)
 * Theatre mode - Forces Posterr to sleep if anything is playing (Requires now screening to also be enabled)

@@ -7,7 +7,7 @@
 * Option to hide user name display on Now Screening
 *
 
-> Removing clickable links to settings is a useful feature when sharing Posterr with multiple users
+> Removing clickable links to settings is a useful feature when sharing Posterr with multiple users. Hiding user names is also prudent, so users do not see each others identifying details. 
 
 ### August 30 - v1.13.0
 * Updated debug page to show all non-sensitive settings.

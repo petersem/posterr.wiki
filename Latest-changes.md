@@ -2,8 +2,8 @@
 * Fix bug where theme tunes still play when sleep mode active
 * Optional feature to disable all clickable links to settings page (must type in /settings in the address bar)
 * Theatre mode - Forces Posterr to sleep if anything is playing (Requires now screening to also be enabled)
-* updated readme
-* update configuration pages in wiki
+* Updated readme
+* Update Posterr configuration pages in wiki
 * Option to hide user information on Now Screening slides
 *
 

@@ -1,6 +1,7 @@
 ### September xx - v1.15.0 (coming soon)
 * Tuned theme fade-in timings to improve effect
 * Messages and tips may now display at the bottom of the settings page
+* Changed settings doco from link to button on settings page
 * 
 
 ### August 31 - v1.14.0

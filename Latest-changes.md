@@ -1,8 +1,11 @@
 ### September xx - v1.15.0 (coming soon)
+*
+
+### September 3 - v1.14.1 
 * Tuned theme fade-in timings to improve effect
 * Messages and tips may now display at the bottom of the settings page
 * Changed settings doco from link to button on settings page
-* 
+* Fix hide user info on Now Screening slide (username was still showing)
 
 ### August 31 - v1.14.0
 * Fix bug where theme tunes still play when sleep mode active

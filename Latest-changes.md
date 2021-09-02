@@ -1,6 +1,7 @@
 ### September xx - v1.15.0 (coming soon)
 * Tuned theme fade-in timings to improve effect
-*
+* Messages and tips may now display at the bottom of the settings page
+* 
 
 ### August 31 - v1.14.0
 * Fix bug where theme tunes still play when sleep mode active

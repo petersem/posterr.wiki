@@ -1,5 +1,7 @@
 ### September xx - v1.15.0 (coming soon)
 *
+### September 23 - v1.14.2 
+* Bug fix to resolve occasional images and themes not downloading (would appear like the slide was showing/playing the wrong details for the image)
 
 ### September 3 - v1.14.1 
 * Tuned theme fade-in timings to improve effect

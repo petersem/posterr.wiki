@@ -1,4 +1,7 @@
-### February 2 2023 - v1.15.0 (coming soon)
+### February xx - v1.15.x (coming soon)
+* 
+
+### February 2 2023 - v1.15.0
 * Package and security updates
 * Fixes for Radarr v4, Sonarr v4, and Readarr v0.1.2. (API Changes)
 

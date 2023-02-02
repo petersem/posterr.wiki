@@ -4,6 +4,7 @@
 ### February 2 2023 - v1.15.0
 * Package and security updates
 * Fixes for Radarr v4, Sonarr v4, and Readarr v0.1.2. (API Changes)
+* Binary files have not been updated yet due to a bug. stay tuned for these, once fixed.
 
 ### September 23 - v1.14.2 
 * Bug fix to resolve occasional images and themes not downloading (would appear like the slide was showing/playing the wrong details for the image)

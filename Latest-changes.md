@@ -5,11 +5,11 @@
 * Fix to roll back change for Sonarr. (Sorry, i released early code for Sonarr v4 beta, by mistake)
 * Updated readme to be more readable. 
 > Binaries are currently broken until I can fix a breaking change in executable packaging tool 
-Tested with:
+#### Tested with:
  - Sonarr v3.0
  - Radarr v4.3
  - Readarr v0.1.3
-
+---
 ### February 2 2023 - v1.15.0
 * Package and security updates
 * Fixes for Radarr v4, Sonarr v4, and Readarr v0.1.2. (API Changes)

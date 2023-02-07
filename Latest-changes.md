@@ -1,6 +1,6 @@
 ### February xx - v1.15.x (coming soon)
 * 
-
+---
 ### February 8 - v1.15.1 
 * Fix to roll back change for Sonarr. (Sorry, i released early code for Sonarr v4 beta, by mistake)
 * Updated readme to be more readable. 

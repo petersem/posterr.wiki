@@ -1,6 +1,9 @@
-### February xx - v1.15.2 (coming soon)
-* Added 'Montserrat' and 'Open Sans' fonts
+### February xx - v1.15.3 (coming soon)
 * 
+
+---
+### February xx - v1.15.2 
+* Added 'Montserrat' and 'Open Sans' fonts
 
 ---
 ### February 8 - v1.15.1 

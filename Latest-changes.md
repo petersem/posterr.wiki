@@ -1,5 +1,7 @@
 ### February xx - v1.15.x (coming soon)
+* Added 'Montserrat' amd 'Open Sans' fonts
 * 
+
 ---
 ### February 8 - v1.15.1 
 * Fix to roll back change for Sonarr. (Sorry, i released early code for Sonarr v4 beta, by mistake)
@@ -9,6 +11,7 @@
  - Sonarr v3.0
  - Radarr v4.3
  - Readarr v0.1.3
+
 ---
 ### February 2 2023 - v1.15.0
 * Package and security updates

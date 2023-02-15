@@ -1,5 +1,7 @@
 ### February xx - v1.15.3 (coming soon)
-* 
+* Recently added (in n days) feature
+*
+> Binaries are currently broken until I can fix a breaking change in executable packaging tool 
 
 ---
 ### February xx - v1.15.2 

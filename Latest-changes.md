@@ -6,6 +6,7 @@
 * Recently added (in n days) feature
 * Updated settings to allow for custom text for recently added
 * Updated settings to allow a specific number of past days to include for recently added
+* Changed 'exit without save' to 'exit' on settings screen. 
 > Note that recently added will ignore 'genre' and 'number to add'. You can have recently added OR on-demand.
 * (Binaries are currently broken until I can fix a breaking change in executable packaging tool)
 

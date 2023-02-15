@@ -11,7 +11,7 @@
 * (Binaries are currently broken until I can fix a breaking change in executable packaging tool)
 
 ---
-### February xx - v1.15.2 
+### February 11 - v1.15.2 
 * Added 'Montserrat' and 'Open Sans' fonts
 
 ---

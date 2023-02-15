@@ -2,9 +2,8 @@
 * Recently added (in n days) feature
 * Updated settings to allow for custom text for recently added
 * Updated settings to allow a specific number of past days to include for recently added
-> Binaries are currently broken until I can fix a breaking change in executable packaging tool 
 > Note that recently added will ignore 'genre' and 'number to add'. You can have recently added OR on-demand.
-
+* (Binaries are currently broken until I can fix a breaking change in executable packaging tool)
 ---
 ### February xx - v1.15.2 
 * Added 'Montserrat' and 'Open Sans' fonts

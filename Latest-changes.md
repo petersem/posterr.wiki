@@ -1,5 +1,10 @@
-### February xx - v1.15.4 (coming soon)
+### February xx - v1.15.5 (coming soon)
 * 
+
+---
+
+### February 15 - v1.15.4
+* Modified to allow for on-demand and recently added titles to both be displayed. 
 
 ---
 ### February 15 - v1.15.3 

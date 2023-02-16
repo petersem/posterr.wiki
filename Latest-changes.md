@@ -1,4 +1,5 @@
 ### February xx - v1.15.5 (coming soon)
+* End time (local) displayed at bottom of the screen for any movie,show, or song that is playing. 
 * 
 
 ---

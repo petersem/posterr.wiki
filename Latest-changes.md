@@ -1,4 +1,9 @@
-### February xx - v1.15.7 (coming soon)
+### February xx - v1.15.8 (coming soon)
+* 
+
+---
+### February 28 - v1.15.7
+* Changed generic book image
 * 
 
 ---

@@ -1,5 +1,9 @@
-### February xx - v1.15.6 (coming soon)
+### February xx - v1.15.7 (coming soon)
 * 
+
+---### February xx - v1.15.6
+* Fix bug for trailing , in filter by users and filter by devices.
+* Filter by users now works, even if you have the user info hidden.
 
 ---
 ### February 17 - v1.15.5 

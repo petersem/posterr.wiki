@@ -3,8 +3,8 @@
 
 ---
 ### February 28 - v1.15.7
-* Changed generic book image
-* 
+* Changed generic book image.
+* Updated Discord links to be consistent.
 
 ---
 ### February 28 - v1.15.6

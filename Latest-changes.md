@@ -1,5 +1,17 @@
-### February xx - v1.15.8 (coming soon)
+### March xx - v1.16.2 (coming soon)
 * 
+
+---
+
+
+### March 6 - v1.16.1
+* Fix Radarr test in debug screen
+
+---
+
+### March 6 - v1.16.0 
+* Exclude titles with specific ratings for on-demand.
+| tttt
 
 ---
 ### February 28 - v1.15.7

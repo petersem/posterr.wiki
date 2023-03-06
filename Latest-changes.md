@@ -3,15 +3,14 @@
 
 ---
 
-
 ### March 6 - v1.16.1
 * Fix Radarr test in debug screen
 
 ---
 
 ### March 6 - v1.16.0 
-* Exclude titles with specific ratings for on-demand.
-> tttt
+* Exclude titles with specific ratings for on-demand. (This uses the metadata from your Plex agent.)
+> Please note that any media that has no rating will be given a flag of 'NR' when displayed in Posterr. This is not filterable. To filter this, you must update all titles with no content rating to either have the correct rating, or give it a rating of 'Not Rated'. You can then filter these out. 
 
 ---
 ### February 28 - v1.15.7

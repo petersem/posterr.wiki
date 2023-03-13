@@ -1,5 +1,10 @@
-### March xx - v1.16.2 (coming soon)
+### March xx - v1.16.3 (coming soon)
 * 
+
+---
+
+### March 13 - v1.16.2
+* Modified to allow on-demand and recently added to display together or individually
 
 ---
 

@@ -4,7 +4,7 @@
 ---
 
 ### September 21 - v1.16.3 
-* Fix where slides do not transition when only using now showing and go from one slide to none. Essentially, it stayed on the old slide. 
+* Fix where slides do not transition when only using now showing and going from one slide to none. Essentially, it stayed on the old slide. 
 
 ---
 

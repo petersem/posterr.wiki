@@ -2,6 +2,10 @@
 * 
 ---
 
+### November 29 - v1.16.6
+* Fix for radarr fanart images - As per previous fix, but i missed it for fanart (background images)
+---
+
 ### November 29 - v1.16.5 
 * Fix for radarr images - found an undocumented change in radarr where the returned dataset changed the name for the image url from url to remoteUrl, which caused radarr images not to load.
 ---

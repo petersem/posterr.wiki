@@ -2,6 +2,10 @@
 * 
 ---
 
+### November 29 - v1.16.5 
+* Fix for radarr images - found an undocumented change in radarr where the returned dataset changed the name for the image url from url to remoteUrl, which caused radarr images not to load.
+---
+
 ### November 29 - v1.16.4 
 * Fix for triviaDB api - added a 5 second delay between calls to the triviadb api as they had impemented limits on how often you could call their service.
 ---

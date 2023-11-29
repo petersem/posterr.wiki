@@ -1,6 +1,9 @@
 ### xxx xx - (coming soon)
 * 
+---
 
+### November 29 - v1.16.4 
+* Fix for triviaDB api - added a 5 second delay between calls to the triviadb api as they had impemented limits on how often you could call their service.
 ---
 
 ### September 21 - v1.16.3 

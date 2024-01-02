@@ -2,6 +2,10 @@
 * 
 ---
 
+### January 2 - v1.16.8
+* Fix for sonarr coming soon class, as sonarr API changed
+---
+
 ### November 29 - v1.16.6
 * Fix for radarr fanart images - As per previous fix, but i missed it for fanart (background images)
 ---

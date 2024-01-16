@@ -2,6 +2,10 @@
 * 
 ---
 
+### January 17 - v1.16.9
+* Added validation to settings page to stop trailing slashes from being added to sonarr, radarr, and readarr URLs.
+---
+
 ### January 2 - v1.16.8
 * Fix for sonarr coming soon class, as sonarr API changed
 ---

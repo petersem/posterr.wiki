@@ -2,6 +2,14 @@
 * 
 ---
 
+### February 3 - v1.16.12
+* Removed debug code
+---
+
+### February 3 - v1.16.11
+* Fixed sleep time bug and display issue
+---
+
 ### January 31 - v1.16.10
 * Fixed debug test for sonarr
 ---

@@ -2,6 +2,10 @@
 * 
 ---
 
+### February 10 - v1.17.2
+* Added icon support for Awtrix integration. Download icons 17668, 1944, and 2649 in the Awtrix UI. 
+---
+
 ### February 10 - v1.17.1
 * Added integration for Awtrix software running on Ulunzi clock or DYI device
 ---

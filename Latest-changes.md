@@ -7,7 +7,7 @@
 ---
 
 ### February 10 - v1.17.1
-* Added integration for Awtrix software running on Ulunzi clock or DYI device
+* Added integration for Awtrix software running on Ulanzi clock or DYI device
 ---
 
 ### February 4 - v1.16.14

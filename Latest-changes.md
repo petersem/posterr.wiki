@@ -2,6 +2,14 @@
 * 
 ---
 
+### February 12 - v1.17.4
+* Minor fixes to debugging output
+---
+
+### February 12 - v1.17.3
+* Minor fixes and enhancements for Awtrix integration
+---
+
 ### February 10 - v1.17.2
 * Added icon support for Awtrix integration. Download icons 17668, 1944, and 2649 in the Awtrix UI. 
 ---

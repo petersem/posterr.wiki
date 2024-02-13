@@ -2,6 +2,10 @@
 * 
 ---
 
+### February 13 - v1.17.6
+* Upgraded base node image from 14 to 21. 
+---
+
 ### February 13 - v1.17.5
 * Minor fixes to Awtrix integration
 ---

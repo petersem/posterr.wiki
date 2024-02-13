@@ -2,6 +2,10 @@
 * 
 ---
 
+### February 13 - v1.17.5
+* Minor fixes to Awtrix integration
+---
+
 ### February 12 - v1.17.4
 * Minor fixes to debugging output
 ---

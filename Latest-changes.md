@@ -2,6 +2,10 @@
 * 
 ---
 
+### February 28 - v1.17.8
+* Custom pictures will be automatically shuffled
+---
+
 ### February 13 - v1.17.6
 * Upgraded base node image from 14 to 21. 
 ---

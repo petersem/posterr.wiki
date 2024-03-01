@@ -2,6 +2,10 @@
 * 
 ---
 
+### March 1 - v1.17.9
+* Bugfix for custom pictures
+---
+
 ### February 28 - v1.17.8
 * Custom pictures will be automatically shuffled
 ---

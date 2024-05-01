@@ -2,6 +2,10 @@
 * 
 ---
 
+### May 1 - v1.17.10
+* Hide mouse cursor after 2 seconds. Fix for potential image cache clear bug. Let me know if this causes issues. 
+---
+
 ### March 1 - v1.17.9
 * Bugfix for custom pictures
 ---

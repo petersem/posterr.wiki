@@ -2,6 +2,10 @@
 * 
 ---
 
+### May 28 - v1.22.1 - You now have the option to use a keyboard for next, previous, and pause of slides. left and right arrors, then spacebar to pause/unpause. When a slide is paused, the tagline at the bottom of the page says 'paused'. (Cannot pause trivia slides)
+* 
+---
+
 ### May 1 - v1.17.10
 * Hide mouse cursor after 2 seconds. Fix for potential image cache clear bug. Let me know if this causes issues. 
 ---
